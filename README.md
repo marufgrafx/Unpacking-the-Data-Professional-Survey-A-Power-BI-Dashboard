@@ -1,3 +1,7 @@
+## Dashboard Preview
+
+![Dashboard](https://github.com/marufgrafx/Unpacking-the-Data-Professional-Survey-A-Power-BI-Dashboard/blob/b5b1acc67ea0bf9809de284718122f4792e18068/Power%20BI%20-%20Final%20Project.png)
+
 ## Overview
 This project involves an in-depth analysis of a survey conducted among data professionals. The goal was to clean, transform, and visualize the data to uncover insights into salaries, popular programming languages, work-life balance, and demographic information. The final output is an interactive dashboard built in Microsoft Power BI.
 
